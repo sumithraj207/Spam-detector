@@ -119,4 +119,4 @@ streamlit run app.py
 
 ---
 
-Built by [Your Name] · 2026
+Built by I. Sumith Raj · 2026
